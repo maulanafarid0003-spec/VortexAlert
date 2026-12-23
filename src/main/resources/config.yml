@@ -1,15 +1,25 @@
 prefix: "&8[&bVortex&3Alert&8]&r "
 
-defaults:
+chat-alert:
+  style: "box" # box or simple
+  border: "&8&m----------------------------------------"
+  header: "&b&lSERVER ALERT"
+  footer-enabled: true
   sound: "BLOCK_NOTE_BLOCK_PLING"
-  title-fade-in-ticks: 10
-  title-stay-ticks: 60
-  title-fade-out-ticks: 15
+
+title-alert:
+  title: "&b&lVORTEX ALERT"
+  fade-in-ticks: 10
+  stay-ticks: 60
+  fade-out-ticks: 15
+  sound: "BLOCK_NOTE_BLOCK_PLING"
+
+actionbar-alert:
+  sound: "BLOCK_NOTE_BLOCK_PLING"
 
 auto-alert:
   enabled: false
   interval-seconds: 600
   messages:
-    - "&eJangan lupa simpan item mahal di ender chest atau base aman."
-    - "&bButuh bantuan? Hubungi staff atau cek aturan server."
-    
+    - "&eStore valuable items in your ender chest or a secure base."
+    - "&bNeed help? Contact staff or read the rules."
