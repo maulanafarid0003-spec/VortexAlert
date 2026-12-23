@@ -25,6 +25,5 @@ jobs:
       - name: Upload JAR artifact
         uses: actions/upload-artifact@v4
         with:
-          name: VortexPlugin-jar
-          path: target/VortexPlugin-*.jar
-          
+          name: VortexAlert-jar
+          path: target/VortexAlert-*.jar
