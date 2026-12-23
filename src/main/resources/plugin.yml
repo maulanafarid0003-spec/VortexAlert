@@ -1,19 +1,18 @@
-name: VortexPlugin
+name: VortexAlert
 version: 1.0.0
-main: id.vortex.plugin.VortexPlugin
+main: id.vortex.alert.VortexAlertPlugin
 api-version: '1.21'
 author: Vortex
-description: Plugin alert ringan untuk server Paper 1.21.11
+description: Lightweight alert plugin for Paper 1.21.11
 
 commands:
-  vortexalert:
-    description: Kirim alert ke server atau reload config
-    usage: /<command> <broadcast|title|actionbar|reload> <pesan>
-    aliases: [valert, va]
-    permission: vortexplugin.admin
+  alert:
+    description: Send chat, title, or actionbar alerts or reload config
+    usage: /<command> <message|chat|title|actionbar|reload> [message]
+    aliases: [a, valert]
+    permission: vortexalert.admin
 
 permissions:
-  vortexplugin.admin:
-    description: Akses penuh command VortexPlugin
+  vortexalert.admin:
+    description: Access to /alert commands
     default: op
-    
