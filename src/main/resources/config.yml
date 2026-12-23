@@ -1,0 +1,15 @@
+prefix: "&8[&bVortex&3Alert&8]&r "
+
+defaults:
+  sound: "BLOCK_NOTE_BLOCK_PLING"
+  title-fade-in-ticks: 10
+  title-stay-ticks: 60
+  title-fade-out-ticks: 15
+
+auto-alert:
+  enabled: false
+  interval-seconds: 600
+  messages:
+    - "&eJangan lupa simpan item mahal di ender chest atau base aman."
+    - "&bButuh bantuan? Hubungi staff atau cek aturan server."
+    
