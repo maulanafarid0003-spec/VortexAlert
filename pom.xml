@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>id.vortex</groupId>
-    <artifactId>VortexPlugin</artifactId>
+    <artifactId>VortexAlert</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
