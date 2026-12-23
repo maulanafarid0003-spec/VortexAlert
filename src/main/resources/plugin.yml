@@ -1,0 +1,19 @@
+name: VortexPlugin
+version: 1.0.0
+main: id.vortex.plugin.VortexPlugin
+api-version: '1.21'
+author: Vortex
+description: Plugin alert ringan untuk server Paper 1.21.11
+
+commands:
+  vortexalert:
+    description: Kirim alert ke server atau reload config
+    usage: /<command> <broadcast|title|actionbar|reload> <pesan>
+    aliases: [valert, va]
+    permission: vortexplugin.admin
+
+permissions:
+  vortexplugin.admin:
+    description: Akses penuh command VortexPlugin
+    default: op
+    
